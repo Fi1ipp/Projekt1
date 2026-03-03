@@ -8,9 +8,10 @@
 <body>
 
 <?php
-    if (true) {
-        <p>Text</p>
+    if (true)  {
+        echo "<p>If statement</p>";
     }
+    echo "<p>Text</p>"
 ?>
     
 </body>
